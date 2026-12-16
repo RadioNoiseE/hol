@@ -4,7 +4,8 @@ import hol.syntax.*;
 
 class Test {
     static {
-        Classical.load(); // implicitly loading bool
+        Bool.load();
+        Classical.load();
 
         Sig.newType("list", 1);
         Sig.newType("prod", 2);

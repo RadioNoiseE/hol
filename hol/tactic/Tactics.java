@@ -15,6 +15,10 @@ public final class Tactics {
         // cannot be instantiated
     }
 
+    static {
+        Bool.load();
+    }
+
     public static Thm prove(Term t, Tactic c) {
         Tactic.State s = c.apply(new Goal(List.of(), t));
         if (!s.gs().isEmpty())
